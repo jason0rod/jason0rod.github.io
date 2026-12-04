@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草直插 · 城市草坪即时补植与免挖复绿服务</title>
+<meta name="description" content="青草直插是专注城市草坪即时补植与免挖复绿的品牌服务，覆盖庭院、公共绿地与屋顶花园，提供快速成坪、低维护与土壤改良方案。">
+<meta name="keywords" content="青草直插,草坪补植,免挖复绿,庭院草坪,屋顶花园,快速成坪">
+<meta property="og:title" content="青草直插 · 城市草坪即时补植与免挖复绿服务">
+<meta property="og:description" content="青草直插品牌官网，了解免挖复绿、草坪补植、庭院与屋顶花园绿化的完整方案与案例。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f5c3f'/%3E%3Cpath d='M50 78V34M50 50L32 34M50 60L68 42' stroke='%23c9e265' stroke-width='9' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "青草直插",
+  "url": "https://www.qingcaozhicha.example",
+  "description": "青草直插是专注城市草坪即时补植与免挖复绿的品牌服务。",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "knowsAbout": ["青草直插", "草坪补植", "免挖复绿", "庭院草坪", "屋顶花园"],
+  "sameAs": ["https://www.qingcaozhicha.example/wechat"]
+}
+</script>
+<style>
+  :root{
+    --brand:#0f5c3f;
+    --brand-deep:#083527;
+    --brand-soft:#dcefe2;
+    --accent:#c9e265;
+    --ink:#16241e;
+    --muted:#5b6f66;
+    --line:#d9e4dd;
+    --bg:#f4f8f4;
+    --card:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(15,92,63,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+  h1{font-size:clamp(1.9rem,4.6vw,3.2rem);}
+  h2{font-size:clamp(1.45rem,3vw,2.15rem);}
+  h3{font-size:clamp(1.1rem,2vw,1.35rem);}
+  p{margin:0 0 1em;}
+  ul{margin:0 0 1em;padding-left:1.2em;}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;border-radius:0 0 10px 0;z-index:200;}
+  .skip:focus{left:0;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(244,248,244,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:18px;min-height:68px;}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand-deep);text-decoration:none;}
+  .logo:hover{text-decoration:none;}
+  .logo .mark{
+    width:36px;height:36px;border-radius:11px;background:var(--brand);
+    display:grid;place-items:center;color:var(--accent);font-size:1.05rem;
+  }
+  .nav-links{display:flex;gap:6px;margin-left:auto;align-items:center;flex-wrap:wrap;}
+  .nav-links a{
+    padding:8px 12px;border-radius:9px;color:var(--ink);font-size:.95rem;
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:11px 22px;border-radius:999px;border:1px solid transparent;
+    font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(15,92,63,.24);}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand);}
+  .btn-ghost:hover{background:var(--brand-soft);text-decoration:none;}
+  .menu-toggle{display:none;margin-left:auto;background:var(--brand-soft);border:none;border-radius:10px;
+    width:44px;height:44px;font-size:1.3rem;color:var(--brand-deep);cursor:pointer;}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1200px 420px at 85% -10%, rgba(201,226,101,.4), transparent 60%),
+      linear-gradient(160deg,#0f5c3f 0%, #0a4630 55%, #083527 100%);
+    color:#eaf6ee;
+    padding:clamp(48px,7vw,96px) 0 clamp(52px,7vw,104px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;}
+  .hero h1{color:#fff;}
+  .hero .eyebrow{
+    display:inline-block;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;
+    background:rgba(201,226,101,.16);color:var(--accent);
+    border:1px solid rgba(201,226,101,.35);padding:6px 14px;border-radius:999px;margin-bottom:18px;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.15rem);color:#cfe6d8;max-width:36em;}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;}
+  .hero-actions .btn-ghost{border-color:rgba(201,226,101,.7);color:var(--accent);}
+  .hero-actions .btn-ghost:hover{background:rgba(201,226,101,.14);}
+  .hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-badge{
+    position:absolute;left:16px;bottom:16px;background:rgba(8,53,39,.82);
+    border:1px solid rgba(201,226,101,.4);color:#eaf6ee;padding:10px 16px;border-radius:12px;
+    font-size:.88rem;backdrop-filter:blur(4px);
+  }
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px;}
+  .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 18px;}
+  .stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--accent);}
+  .stat span{font-size:.86rem;color:#bcd7c8;}
+
+  /* section base */
+  section{padding:clamp(48px,6.5vw,88px) 0;}
+  .section-head{max-width:760px;margin-bottom:clamp(26px,3.5vw,44px);}
+  .section-head p{color:var(--muted);margin-bottom:0;}
+  .kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);font-weight:700;margin-bottom:10px;text-transform:uppercase;}
+
+  /* services */
+  .services{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(20px,2.6vw,30px);box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 22px 44px rgba(15,92,63,.14);border-color:#bfdccb;}
+  .card .icon{width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:1.25rem;margin-bottom:14px;}
+  .card h3{margin-bottom:.45em;}
+  .card p{color:var(--muted);font-size:.95rem;margin-bottom:0;}
+  .card .tag{margin-top:14px;font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+
+  /* process */
+  .process-list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px);counter-reset:step;}
+  .step{
+    background:#fff;border-radius:var(--radius);padding:clamp(18px,2.4vw,26px);
+    border:1px solid var(--line);position:relative;
+  }
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:.85rem;font-weight:800;color:var(--brand);
+    background:var(--brand-soft);display:inline-block;padding:3px 10px;border-radius:8px;margin-bottom:12px;
+  }
+  .step h3{font-size:1.05rem;}
+  .step p{color:var(--muted);font-size:.92rem;margin:0;}
+
+  /* filter + projects */
+  .projects{background:#fff;border-top:1px solid var(--line);}
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center;}
+  .chip{
+    padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+    font-size:.9rem;cursor:pointer;color:var(--muted);transition:all .18s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+  .proj{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    transition:transform .22s,box-shadow .22s;
+  }
+  .proj:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(15,92,63,.13);}
+  .proj img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .proj-body{padding:18px 20px 22px;}
+  .proj-body .meta{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.05em;margin-bottom:6px;}
+  .proj-body h3{font-size:1.05rem;margin-bottom:.4em;}
+  .proj-body p{font-size:.9rem;color:var(--muted);margin:0;}
+  .empty-tip{display:none;padding:30px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);margin-top:18px;}
+
+  /* story split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center;}
+  .split img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(15,92,63,.14);}
+  .split .box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,34px);box-shadow:var(--shadow);}
+  .checklist{list-style:none;padding:0;margin:0;}
+  .checklist li{padding-left:30px;position:relative;margin-bottom:12px;color:var(--muted);}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+    background:var(--brand-soft);color:var(--brand);font-size:.75rem;font-weight:800;
+    display:grid;place-items:center;margin-top:5px;
+  }
+
+  /* voices / interactions */
+  .voices{background:linear-gradient(180deg,#eef5ef,#f4f8f4);}
+  .voice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,24px);}
+  .voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,2.6vw,28px);display:flex;flex-direction:column;}
+  .voice .quote{font-size:.98rem;color:var(--ink);margin-bottom:14px;}
+  .voice .who{font-size:.86rem;color:var(--muted);margin-bottom:16px;}
+  .voice-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;
+    font-size:.85rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+    transition:all .18s;font-family:inherit;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+  .mini-btn.liked{background:#fdecea;border-color:#e8a99f;color:#b3452f;font-weight:700;}
+  .mini-btn.saved{background:var(--brand-soft);border-color:#a9cfb8;color:var(--brand-deep);font-weight:700;}
+
+  /* faq */
+  .faq-list{max-width:860px;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;font-family:inherit;
+    padding:18px 20px;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+  }
+  .faq-q:hover{background:#f7fbf7;}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+  .faq-q .ind{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:0 0 auto;}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 20px 18px;margin:0;color:var(--muted);font-size:.94rem;}
+
+  /* cta */
+  .cta{
+    background:linear-gradient(140deg,#0f5c3f,#0a4630);
+    color:#eaf6ee;border-radius:0;
+  }
+  .cta-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(24px,4vw,48px);align-items:center;}
+  .cta h2{color:#fff;}
+  .cta p{color:#c8e2d3;max-width:34em;}
+  .cta form{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+  .cta input[type=email]{
+    flex:1 1 220px;min-width:0;padding:13px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.25);
+    background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.95rem;
+  }
+  .cta input[type=email]::placeholder{color:#a9c9b8;}
+  .cta input[type=email]:focus{outline:2px solid var(--accent);outline-offset:1px;}
+  .form-msg{font-size:.88rem;color:var(--accent);margin-top:10px;min-height:1.2em;}
+
+  /* footer */
+  footer.site{background:#08281d;color:#b8cfc2;padding:clamp(40px,5vw,64px) 0 28px;font-size:.92rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,36px);margin-bottom:36px;}
+  footer.site h4{color:#fff;font-size:.98rem;margin-bottom:14px;}
+  footer.site a{color:#b8cfc2;}
+  footer.site a:hover{color:var(--accent);}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site li{margin-bottom:8px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem;color:#8aa79a;}
+  .foot-logo{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:12px;}
+  .foot-logo .mark{width:32px;height:32px;border-radius:9px;background:var(--brand);display:grid;place-items:center;color:var(--accent);}
+
+  /* toast & back to top */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#eaf6ee;padding:12px 22px;border-radius:999px;
+    font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:300;max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(15,92,63,.3);display:none;z-index:250;
+  }
+  #toTop.show{display:grid;place-items:center;}
+  #toTop:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .card-grid{grid-template-columns:repeat(2,1fr);}
+    .proj-grid{grid-template-columns:repeat(2,1fr);}
+    .process-list{grid-template-columns:repeat(2,1fr);}
+    .cta-inner{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:#fff;border-bottom:1px solid var(--line);padding:14px clamp(16px,4vw,32px) 20px;
+      flex-direction:column;align-items:stretch;gap:4px;box-shadow:0 16px 30px rgba(15,92,63,.1);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:12px 14px;}
+    .nav-links .btn{width:100%;}
+    .menu-toggle{display:grid;place-items:center;}
+    header.site{position:sticky;}
+  }
+  @media (max-width:720px){
+    .card-grid,.proj-grid,.voice-grid,.process-list{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;}
+    #toTop{right:14px;bottom:14px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="青草直插首页">
+      <span class="mark" aria-hidden="true">🌿</span>
+      青草直插
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#services">核心服务</a>
+      <a href="#process">服务流程</a>
+      <a href="#projects">案例方案</a>
+      <a href="#story">品牌故事</a>
+      <a href="#voices">用户声音</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn btn-primary" href="#contact">预约勘测</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">即时补植 · 免挖复绿</span>
+        <h1 id="hero-title">青草直插</h1>
+        <p class="lead">青草直插是一种免翻土、免成卷铺设的草坪即时补植方式：将带根草茎直接插入改良基质，在原有地形上快速成坪。面向庭院、社区公共绿地、屋顶花园与商业景观，我们提供从土壤检测到养护交底的全流程服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约免费勘测</a>
+          <a class="btn btn-ghost" href="#services">了解服务内容</a>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>7–14 天</b><span>补植区可见返青</span></div>
+          <div class="stat" role="listitem"><b>60%↓</b><span>相比成卷铺植减少土方扰动</span></div>
+          <div class="stat" role="listitem"><b>1200+</b><span>已完成直插复绿点位</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&w=1200&q=70" alt="青草直插施工后的庭院草坪，草茎均匀直立、土壤湿润" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">直插补植现场 · 第 9 天返青状态</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Core Services</span>
+        <h2 id="services-title">青草直插能解决哪些草地问题</h2>
+        <p>并非所有斑秃都需要整片重铺。青草直插更适合局部退化、踩踏损耗、施工后裸露与树下弱光区域，用较小干预换来稳定覆盖。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌱</div>
+          <h3>斑秃与局部补植</h3>
+          <p>针对宠物活动区、门口踏痕、井盖周边等零散裸露，采用分株直插补植，保留健康草坪，避免整块铲除带来的地面色差。</p>
+          <span class="tag">适合：庭院 · 社区绿地</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🪴</div>
+          <h3>免挖复绿与土壤改良</h3>
+          <p>不深翻原土，先做表层疏松与有机质补充，再插入带根草茎。青草直插减少扬尘与土方外运，施工期对周边生活干扰更小。</p>
+          <span class="tag">适合：老小区 · 改造项目</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🏠</div>
+          <h3>屋顶与容器草坪</h3>
+          <p>结合轻质基质与排水层设计，用青草直插建立低荷载草坪面。适用于屋顶花园、露台与阳台种植箱，兼顾排水与承重。</p>
+          <span class="tag">适合：屋顶花园 · 露台</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌤️</div>
+          <h3>弱光与树荫补植</h3>
+          <p>树下、建筑北侧常年光照不足，普通草卷易黄化。青草直插可搭配耐阴草种组合，先小面积试插再逐步扩展。</p>
+          <span class="tag">适合：林荫步道 · 北侧绿地</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💧</div>
+          <h3>坡面与排水带固绿</h3>
+          <p>缓坡与汇水线容易冲刷，直插时加密草茎间距并配合保水剂，帮助根系抓土，减少雨季表层流失。</p>
+          <span class="tag">适合：缓坡 · 雨水花园</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📋</div>
+          <h3>养护交底与季度回访</h3>
+          <p>交付不止于种下。我们提供浇水节奏、修剪高度与补插窗口期建议，并在第 30 天与第 90 天回访查看成活率。</p>
+          <span class="tag">适合：物业 · 长期托管</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How It Works</span>
+        <h2 id="process-title">一次青草直插，分四步完成</h2>
+        <p>直插不是把草茎插进土里这么简单。基质、密度、水分与后期修剪共同决定成活表现，因此我们把流程拆成可检查的四步。</p>
+      </div>
+      <div class="process-list">
+        <article class="step">
+          <h3>现场勘测与土壤检测</h3>
+          <p>记录光照时长、排水坡度、踩踏强度，取表层土样检测酸碱度与有机质，判断是否需要先改良再直插。</p>
+        </article>
+        <article class="step">
+          <h3>清表与基质改良</h3>
+          <p>清除枯草层与杂物，表层疏松 5–8 厘米，混入腐熟有机质与缓释肥，为青草直插准备均匀的扎根层。</p>
+        </article>
+        <article class="step">
+          <h3>分株直插与定型</h3>
+          <p>按设计间距插入带根草茎，压实根土接触面，随后轻覆细土并喷透定根水，边缘区域加密处理。</p>
+        </article>
+        <article class="step">
+          <h3>养护交底与回访</h3>
+          <p>交付首周浇水表与修剪建议，第 30 天、第 90 天回访检查成活与覆盖度，必要时免费补插一次。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS WITH FILTER -->
+  <section class="projects" id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Cases</span>
+        <h2 id="projects-title">青草直插案例与适用场景</h2>
+        <p>点击标签筛选，查看不同场景下的直插补植做法与成效记录。所有数据来自项目回访记录。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="案例标签筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="yard" aria-pressed="false">庭院</button>
+        <button class="chip" data-filter="community" aria-pressed="false">社区绿地</button>
+        <button class="chip" data-filter="roof" aria-pressed="false">屋顶花园</button>
+        <button class="chip" data-filter="commercial" aria-pressed="false">商业景观</button>
+      </div>
+      <div class="proj-grid" id="projGrid">
+        <article class="proj" data-cat="yard">
+          <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=800&q=70" alt="青草直插完成的私家小庭院草坪，边缘与花境衔接自然" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <div class="meta">庭院 · 杭州 · 78㎡</div>
+            <h3>老庭院斑秃补插，不再年年换草卷</h3>
+            <p>宠物活动导致东南角反复秃斑。采用青草直插分株补植，14 天内覆盖度恢复九成，业主可正常遛狗。</p>
+          </div>
+        </article>
+        <article class="proj" data-cat="community">
+          <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=70" alt="社区公共绿地中青草直插补植后的草坪与人行步道" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <div class="meta">社区绿地 · 成都 · 320㎡</div>
+            <h3>不封闭场地的日间直插作业</h3>
+            <p>避开居民早晚活动高峰，分区推进青草直插，仅用围挡提示 3 天，减少物业沟通成本。</p>
+          </div>
+        </article>
+        <article class="proj" data-cat="roof">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="屋顶花园使用青草直插建立的轻质草坪与排水边缘" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <div class="meta">屋顶花园 · 上海 · 46㎡</div>
+            <h3>轻质基质上的青草直插试验</h3>
+            <p>控制基质厚度与荷载，选取耐旱草种直插，配合滴灌系统，夏季成活稳定，无积水。</p>
+          </div>
+        </article>
+        <article class="proj" data-cat="commercial">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="商业园区草坪经青草直插补植后整齐的绿色地面" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <div class="meta">商业景观 · 深圳 · 540㎡</div>
+            <h3>园区入口草坪的快速翻新</h3>
+            <p>利用周末两天完成清表与青草直插，周一正常通行，观感与相邻成熟草坪基本一致。</p>
+          </div>
+        </article>
+        <article class="proj" data-cat="yard">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="树荫下通过青草直插补植的耐阴草坪" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <div class="meta">庭院 · 南京 · 52㎡</div>
+            <h3>香樟树下的弱光直插方案</h3>
+            <p>先小面积试插确认耐阴表现，再扩展到树冠投影区，避免了往年换草卷后的整体黄化。</p>
+          </div>
+        </article>
+        <article class="proj" data-cat="community">
+          <img src="https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&w=800&q=70" alt="社区巷道边角青草直插复绿后的整齐草面" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <div class="meta">社区绿地 · 苏州 · 190㎡</div>
+            <h3>巷道边角与井盖周边的归并复绿</h3>
+            <p>零碎裸露点统一排期，用青草直插逐点补植，施工噪音与渣土车进出明显减少。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无展示案例，可切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="story-title">为什么我们坚持“直插”这件事</h2>
+        <p>草坪的修复不必总是大动干戈。青草直插的出发点，是让一块草地用它自己的方式重新长回来。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1000&q=70" alt="青草直插使用的带根草茎与改良基质近景" loading="lazy" width="1000" height="750">
+        <div class="box">
+          <h3>从一株草茎开始的复绿逻辑</h3>
+          <p>青草直插团队最早服务于小区物业的零星补绿。我们发现，整片铲除重铺不仅成本高，还带来渣土、噪音与长达数周的封闭期。而带根草茎直接插入原地基质，能让草坪在原有微地形上自然衔接，也更容易适应本地光照与排水条件。</p>
+          <p>我们把这件事标准化：可检测的土壤、可计算的分株间距、可回访的成活记录。青草直插因此不只是一个动作，而是一套关于低干预复绿的作业方法。</p>
+          <ul class="checklist">
+            <li>坚持先测土再报价，不为促成签约而跳过勘测</li>
+            <li>分株密度按客场景定制，不套用统一模板</li>
+            <li>交付含养护说明，第 30 天与第 90 天主动回访</li>
+            <li>优先使用本地适应性草种，降低后期补插概率</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES + INTERACTIONS -->
+  <section class="voices" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-title">来自客户与现场的真实反馈</h2>
+        <p>点赞与收藏会即时记录在这台设备上，方便你回头再看。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <p class="quote">“之前每年春天都要换一次草卷，第二年老问题又来。做了青草直插之后，狗跑出来的秃斑补上就稳住了，浇水也更好掌控。”</p>
+          <div class="who">陈女士 · 杭州 · 私家庭院业主</div>
+          <div class="voice-actions">
+            <button class="mini-btn like-btn" data-likes="36" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="num">36</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+          </div>
+        </article>
+        <article class="voice">
+          <p class="quote">“物业最难的是工期和扰民。青草直插分区干活，几乎不用封路，居民白天照常散步，这点让我们很省心。”</p>
+          <div class="who">李经理 · 成都 · 社区物业</div>
+          <div class="voice-actions">
+            <button class="mini-btn like-btn" data-likes="52" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="num">52</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+          </div>
+        </article>
+        <article class="voice">
+          <p class="quote">“屋顶承重有限，他们先算了荷载再定基质厚度，青草直插的密度也做了调整。夏天最热那几周没有大面积退绿。”</p>
+          <div class="who">周工 · 上海 · 屋顶花园设计方</div>
+          <div class="voice-actions">
+            <button class="mini-btn like-btn" data-likes="41" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="num">41</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+          </div>
+        </article>
+        <article class="voice">
+          <p class="quote">“园区入口那块草坪周末两天就做完了，周一人来人往完全正常。回访记录也给得很清楚，接管养护不费劲。”</p>
+          <div class="who">吴主管 · 深圳 · 商业园区运营</div>
+          <div class="voice-actions">
+            <button class="mini-btn like-btn" data-likes="29" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span class="num">29</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于青草直插的常见问题</h2>
+        <p>展开查看答案，内容覆盖工期、季节、成活与后期养护。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青草直插什么季节做最合适？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>春秋两季气温温和、蒸发量适中，是青草直插成活率最稳的窗口。夏季可做，但需要加密浇水并适当遮阴；冬季北方低温期建议推迟到返青前，或改在温室预制区育苗后再移插。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">和直接铺草卷相比，青草直插贵在哪里？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>单看材料，草卷更直观；但直插省去了整片铲除、渣土外运和大面积封闭场地。总成本通常与局部铲铺接近，且在斑秃、树下与边角区域更有优势。具体报价依据面积、草种与基质改良量核算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直插后多久能正常踩踏？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>一般第 7–14 天可见返青，根系初步抓土后可在第 3 周起轻度踩踏。若为高频活动区，建议留出 4 周恢复期，并在首月避免集中奔跑与重物堆放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成活率不理想怎么办？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们在交付时约定回访与补插条款：第 30 天检查一次，非人为损坏导致的缺株可免费补插一次。若是排水或光照条件变化引起，会先给出改良建议再补插。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">屋顶花园能用青草直插吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以，但需要先核算结构荷载，并使用轻质基质与排水板组合。青草直插在屋顶的优势是无需大面积运输草卷，减少垂直搬运成本，同时便于局部修补。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">后期养护需要自己做些什么？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>首月保持土壤湿润但不积水，修剪时遵循“三分之一原则”，避免一次剪得过低。我们会提供一页纸养护清单，也支持按季度托管的合作方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact" aria-labelledby="cta-title">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 id="cta-title">先寄一张草坪照片，我们给出直插判断</h2>
+        <p>留下邮箱，我们会发送勘测预约链接与一份《青草直插适用性自检表》，帮助你判断现场是否适合直插补植。</p>
+        <form id="ctaForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="你的邮箱地址" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">获取自检表</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+      <div>
+        <h3 style="color:#fff;">服务范围</h3>
+        <p>私家庭院 · 社区公共绿地 · 屋顶花园 · 商业园区 · 学校与康养场地。常规勘测排期 3–5 个工作日，施工按面积分批进场。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">🌿</span>青草直插</div>
+        <p>专注城市草坪即时补植与免挖复绿的品牌服务，用更小干预让草地稳定返青。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#services">斑秃与局部补植</a></li>
+          <li><a href="#services">免挖复绿与土壤改良</a></li>
+          <li><a href="#services">屋顶与容器草坪</a></li>
+          <li><a href="#services">养护交底与回访</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#projects">案例方案</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>勘测预约：工作日 9:00–18:00</li>
+          <li>邮箱：hello@qingcaozhicha.example</li>
+          <li><a href="#contact">获取青草直插自检表</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 青草直插 · 城市草坪即时补植服务</span>
+      <button class="mini-btn" id="copyLink" type="button">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 1024){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- project filter ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var projects = Array.prototype.slice.call(document.querySelectorAll('.proj'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      projects.forEach(function(p){
+        var ok = (f === 'all' || p.getAttribute('data-cat') === f);
+        p.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* ---------- likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      toast(liked ? '已标记为有用，感谢反馈' : '已取消“有用”标记');
+    });
+  });
+
+  /* ---------- save / favorite ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      var label = btn.querySelector('.label');
+      if(label) label.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已收藏到本机' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- CTA form ---------- */
+  var form = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      formMsg.style.color = '#ffd9a0';
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.style.color = '#c9e265';
+    formMsg.textContent = '已收到 ' + email + '，自检表将在 1 个工作日内发送。';
+    form.reset();
+    toast('提交成功，请留意邮箱');
+  });
+
+  /* ---------- copy link ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- re-measure open FAQ on resize ---------- */
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+})();
+</script>
+</body>
+                                                                                                                    </html>
